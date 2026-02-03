@@ -1,0 +1,7 @@
+#!/bin/sh
+
+echo "Running PHP-CS-Fixer check..."
+docker exec php-app composer cs-fix
+
+echo "Running PHPStan..."
+docker exec php-app composer phpstan
